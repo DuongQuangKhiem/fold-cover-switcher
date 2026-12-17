@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FoldCover Switcher</string>
+    <string name="tile_label">Màn ngoài (Cover)</string>
+    <string name="shortcut_force_cover_short">Bật màn ngoài</string>
+    <string name="shortcut_force_cover_long">Tắt màn trong &amp; bật màn ngoài</string>
+    <string name="shortcut_reset_short">Mặc định</string>
+    <string name="shortcut_reset_long">Khôi phục tự động theo bản lề</string>
+    <string name="shortcut_toggle_short">Đổi màn hình</string>
+    <string name="shortcut_toggle_long">Chuyển đổi nhanh màn ngoài / mặc định</string>
+</resources>

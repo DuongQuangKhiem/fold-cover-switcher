@@ -1,0 +1,3 @@
+-keep class com.foldcover.switcher.shizuku.ShellUserService { *; }
+-keep interface com.foldcover.switcher.IShellService { *; }
+-keep class com.foldcover.switcher.IShellService$** { *; }

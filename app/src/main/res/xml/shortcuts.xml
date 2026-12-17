@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="toggle_cover"
+        android:enabled="true"
+        android:icon="@drawable/ic_cover_screen"
+        android:shortcutShortLabel="@string/shortcut_toggle_short"
+        android:shortcutLongLabel="@string/shortcut_toggle_long">
+        <intent
+            android:action="com.foldcover.switcher.ACTION_TOGGLE_COVER"
+            android:targetPackage="com.foldcover.switcher"
+            android:targetClass="com.foldcover.switcher.ToggleCoverActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="force_cover"
+        android:enabled="true"
+        android:icon="@drawable/ic_cover_screen"
+        android:shortcutShortLabel="@string/shortcut_force_cover_short"
+        android:shortcutLongLabel="@string/shortcut_force_cover_long">
+        <intent
+            android:action="com.foldcover.switcher.ACTION_FORCE_COVER"
+            android:targetPackage="com.foldcover.switcher"
+            android:targetClass="com.foldcover.switcher.ToggleCoverActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="reset_auto"
+        android:enabled="true"
+        android:icon="@drawable/ic_cover_screen"
+        android:shortcutShortLabel="@string/shortcut_reset_short"
+        android:shortcutLongLabel="@string/shortcut_reset_long">
+        <intent
+            android:action="com.foldcover.switcher.ACTION_RESET_AUTO"
+            android:targetPackage="com.foldcover.switcher"
+            android:targetClass="com.foldcover.switcher.ToggleCoverActivity" />
+    </shortcut>
+</shortcuts>
